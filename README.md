@@ -1,4 +1,4 @@
-# Osmo 360 Remote cho Amazfit T-Rex 3
+# Remote Dji osmo cho Amazfit T-Rex 3
 
 Bản thử nghiệm, chỉ dành cho T-Rex 3. App không chính thức, không liên quan tới DJI hay Zepp Health.
 
